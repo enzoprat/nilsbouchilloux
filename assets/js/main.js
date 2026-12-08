@@ -348,8 +348,8 @@
      sont les deux sites réellement travaillés.
      ------------------------------------------------------------------------ */
   var FORMULES = {
-    heure: { nom: "Cours particulier", prix: "80 €", option: "Cours particulier, 1 h, 80 €" },
-    deuxheures: { nom: "Cours particulier de deux heures", prix: "160 €", option: "Cours particulier, 2 h, 160 €" },
+    heure: { nom: "Cours particulier", prix: "70 €", option: "Cours particulier, 1 h, 70 €" },
+    deuxheures: { nom: "Cours particulier de deux heures", prix: "140 €", option: "Cours particulier, 2 h, 140 €" },
     duo: { nom: "Cours à deux", prix: "95 €", option: "Cours à deux, 1 h, 95 €" },
     duoDeuxHeures: { nom: "Cours à deux, deux heures", prix: "190 €", option: "Cours à deux, 2 h, 190 €" }
   };

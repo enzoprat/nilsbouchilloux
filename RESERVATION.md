@@ -130,7 +130,7 @@ repliés sous le planning. Plus besoin de toucher à Supabase pour changer un
 prix.
 
 **Mes prestations** — nom, nombre de personnes, durée, tarif. La durée
-s'écrit comme on la dit : `1h`, `1h30`, `90`. Le prix aussi : `80`, `47,50`.
+s'écrit comme on la dit : `1h`, `1h30`, `90`. Le prix aussi : `70`, `47,50`.
 Toute modification est en ligne à la seconde suivante, sans redéploiement.
 
 **Mes lieux** — nom, ville, et le repère de couleur (`vert` ou `sable`) qui
@@ -142,8 +142,8 @@ Deux garde-fous, et ils comptent :
   quitte le site, les réservations et les journées passées le gardent. La
   suppression franche n'est proposée que si personne n'y renvoie.
 - **Changer un prix ne réécrit pas le passé.** Chaque réservation a figé son
-  tarif et sa durée au moment où elle a été prise. Passer l'heure de 80 à
-  90 € ne transforme pas rétroactivement les réservations à 80 €.
+  tarif et sa durée au moment où elle a été prise. Passer l'heure de 70 à
+  80 € ne transforme pas rétroactivement les réservations à 70 €.
 
 Le tarif affiché au client et celui des e-mails viennent tous deux de la
 base, jamais du JavaScript : un client ne peut pas forger un prix.

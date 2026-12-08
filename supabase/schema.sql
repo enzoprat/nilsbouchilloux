@@ -62,8 +62,8 @@ create table if not exists public.formules (
 );
 
 insert into public.formules (code, libelle, personnes, duree_minutes, prix_centimes, ordre) values
-  ('particulier-1h', 'Cours particulier',  1,  60,  8000, 1),
-  ('particulier-2h', 'Cours particulier',  1, 120, 16000, 2),
+  ('particulier-1h', 'Cours particulier',  1,  60,  7000, 1),
+  ('particulier-2h', 'Cours particulier',  1, 120, 14000, 2),
   ('duo-1h',         'Cours à deux',       2,  60,  9500, 3),
   ('duo-2h',         'Cours à deux',       2, 120, 19000, 4)
 on conflict (code) do update
